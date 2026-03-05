@@ -7,7 +7,7 @@ function App() {
   const [count, setCount] = useState(0)
   
   return (
-   <h1 className="text-red-300">Hello World</h1>
+   <h1 className="text-base otalic text-red-300">Hello World</h1>
   
   )
 }
